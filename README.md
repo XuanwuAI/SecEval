@@ -74,7 +74,7 @@ The dataset is in json format. Each question has the following fields:
 You can download the json file of the dataset by running.
 
 ```
-wget https://huggingface.co/datasets/XuanwuAI/SecEval/blob/main/questions.json
+wget https://huggingface.co/datasets/XuanwuAI/SecEval/raw/main/questions.json
 ```
 
 Or you can load the dataset from [Huggingface](https://huggingface.co/datasets/XuanwuAI/SecEval).
